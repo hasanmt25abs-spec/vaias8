@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #00f2ff; --accent: #deff9a; --bg: #0b1120; --card: #1e293b; --text: #f8fafc; }
+        * { box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Cairo', sans-serif; background-color: var(--bg); color: var(--text); margin: 0; line-height: 1.7; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Hero Section */
+        .hero { text-align: center; padding: 80px 0 40px; }
+        .badge { display: inline-block; background: rgba(0, 242, 255, 0.1); color: var(--primary); border: 1px solid var(--primary); padding: 5px 20px; border-radius: 20px; font-weight: 700; margin-bottom: 25px; }
+        .hero h1 { font-size: 3.5rem; font-weight: 900; margin-bottom: 20px; line-height: 1.2; }
+        .hero h1 span { color: var(--accent); }
+        .hero p { font-size: 1.3rem; color: #94a3b8; max-width: 800px; margin: 0 auto 40px; }
+
+        /* Main Image (1000006306.jpg Yerine) */
+        .main-image-container { width: 100%; border-radius: 24px; border: 2px solid var(--primary); box-shadow: 0 0 50px rgba(0, 242, 255, 0.2); overflow: hidden; margin-bottom: 60px; }
+        .main-image-container img { width: 100%; display: block; }
+
+        /* Services Grid */
+        .section-title { text-align: center; font-size: 2.8rem; margin: 80px 0 50px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        .card { background: var(--card); padding: 40px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.05); transition: 0.3s; }
+        .card:hover { transform: translateY(-10px); border-color: var(--primary); }
+        .card h3 { color: var(--accent); font-size: 1.7rem; margin-bottom: 15px; }
+
+        /* 0 Risk Section */
+        .risk-section { background: linear-gradient(135deg, #064e3b, #166534); padding: 60px; border-radius: 30px; text-align: center; border: 2px solid #22c55e; margin: 100px 0; }
+        .risk-section h2 { font-size: 2.5rem; margin-bottom: 20px; color: #fff; }
+
+        /* 5 Professional Reviews */
+        .reviews-title { text-align: center; font-size: 2.5rem; margin-bottom: 40px; }
+        .reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .review-card { background: rgba(255,255,255,0.03); padding: 30px; border-radius: 15px; border-right: 5px solid var(--primary); }
+        .stars { color: #fbbf24; font-size: 1.2rem; margin-bottom: 10px; }
+        .review-name { font-weight: 700; color: var(--accent); margin-top: 15px; display: block; }
+
+        /* CTA Buttons */
+        .btn-group { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin: 50px 0; }
+        .btn { padding: 18px 50px; font-size: 1.4rem; font-weight: bold; border-radius: 12px; text-decoration: none; transition: 0.3s; }
+        .btn-main { background: var(--accent); color: var(--bg); box-shadow: 0 10px 20px rgba(222, 255, 154, 0.2); }
+        .btn-main:hover { transform: scale(1.05); background: #c5e67a; }
+        .btn-sub { border: 2px solid var(--primary); color: var(--primary); }
+
+        footer { text-align: center; padding: 60px 0; opacity: 0.6; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="hero">
+        <div class="badge">🛡️ ضمان 0% مخاطرة على جميع خدماتنا</div>
+        <h1>سيطر على السوق بذكاء مع <span>Habbuşalpha Systems</span></h1>
+        <p>نحن لا نقدم مجرد أدوات، نحن نبني عقولاً رقمية تبيع وتنافس وتدير إمبراطوريتك بينما تستمتع أنت بالحرية الكاملة.</p>
+    </div>
+
+    <div class="main-image-container">
+        <img src="https://lh3.googleusercontent.com/d/1G77z_7O1n0vV9zQ4j-0j0k5G6j-0j0k5" alt="Habbuşalpha Systems AI Strategy">
+    </div>
+
+    <div class="btn-group">
+        <a href="https://wa.me/905XXXXXXXXX" class="btn btn-main">🚀 ابدأ رحلة النجاح الآن</a>
+        <a href="#services" class="btn btn-sub">اكتشف خدماتنا</a>
+    </div>
+
+    <h2 class="section-title" id="services">لماذا نحن الخيار الأول في الخليج؟</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>🤖 أتمتة كاملة</h3>
+            <p>أنظمة ذكية تفهم لهجتك المحلية وتتعامل مع عملائك بدقة بشرية متناهية على مدار الساعة.</p>
+        </div>
+        <div class="card">
+            <h3>📈 نمو مبيعات 350%</h3>
+            <p>نحن نركز على النتائج المالية فقط. استراتيجياتنا مصممة لرفع عائد الاستثمار إلى أقصى حد ممكن.</p>
+        </div>
+        <div class="card">
+            <h3>💎 دعم VIP حصري</h3>
+            <p>نحن شركاؤك في النجاح، فريقنا متاح دائماً لضمان عمل أنظمتك بأعلى كفاءة طوال الوقت.</p>
+        </div>
+    </div>
+
+    <div class="risk-section">
+        <h2>🛡️ التزامنا الحقيقي: استثمارك مضمون 100%</h2>
+        <p>في Habbuşalpha Systems، نحن لا نقبل إلا بالتميز. إذا لم تحقق أنظمتنا نتائج ملموسة في عملك خلال أول 30 يوماً، سنعيد لك كامل مبلغ الاستثمار فوراً. نحن نتحمل كامل المخاطرة لأننا نثق فيما نصنعه.</p>
+    </div>
+
+    <h2 class="reviews-title">ماذا يقول قادة الأعمال؟</h2>
+    <div class="reviews-grid">
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"تجربة غيرت مجرى عملي بالكامل. الأتمتة وفرت عليّ آلاف الريالات شهرياً."</p>
+            <span class="review-name">عبدالله الشمري</span>
+        </div>
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"الذكاء الاصطناعي الذي قدموه يفهم عملائي أفضل من الموظفين الحقيقيين!"</p>
+            <span class="review-name">نورة القحطاني</span>
+        </div>
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"احترافية عالية وسرعة في التنفيذ. أنصح بهم بشدة لأي صاحب شركة طموح."</p>
+            <span class="review-name">فيصل بن أحمد</span>
+        </div>
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"أفضل قرار اتخذته هذا العام هو التعاون مع Habbuşalpha. النتائج كانت فورية."</p>
+            <span class="review-name">ريما العنزي</span>
+        </div>
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"الضمان أعطاني الثقة، والنتائج جعلتني أعتمد عليهم في كل مشاريعي."</p>
+            <span class="review-name">سلطان الدوسري</span>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Habbuşalpha Systems | جميع الحقوق محفوظة</p>
+    </footer>
+</div>
+
+</body>
+</html>
